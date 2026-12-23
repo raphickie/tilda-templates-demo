@@ -1,0 +1,506 @@
+<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Пенка — уборка квартир в Москве</title><meta name="description" content="Демо клинингового сервиса с выбором уборки и расчётом стоимости по площади."><style>body{margin:0}html{scroll-behavior:auto}@font-face{font-family:Manrope;font-style:normal;font-weight:400;font-display:swap;src:url("400.woff2") format("woff2")}
+@font-face{font-family:Manrope;font-style:normal;font-weight:700;font-display:swap;src:url("700.woff2") format("woff2")}
+.pnk{--ink:#192f45;--denim:#37648d;--wash:#e9f2f9;--muted:#4b6074;--line:#dbe4ed;--paper:#fff;--ring:#42688b;--wide:1440px;--gutter:clamp(20px,5.45vw,80px);--edge:clamp(16px,2.4vw,36px);font:400 18px/1.48 Manrope,Arial,sans-serif;letter-spacing:-.02em;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;text-align:left;overflow-wrap:break-word}
+.pnk :where(a,main,header,nav,footer,article,section,h1,h2,h3,p,strong,span,div,label,dialog,summary,details,button,input,textarea,select,fieldset,legend,img,svg,ul,li,hr){box-sizing:border-box}
+.pnk :where(h1,h2,h3,p,ul,li,fieldset,legend,hr){padding:0;margin:0;border:0}
+.pnk svg{display:block;flex-shrink:0}
+.pnk img{max-width:100%;display:block}
+.pnk a{color:inherit!important;text-decoration:none!important}
+.pnk :where(a,button,summary,input,select){-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.pnk :is(input,textarea,select,button){color:inherit;font:inherit;letter-spacing:inherit;margin:0}
+.pnk button{padding:0;background:none;border:0;text-align:inherit}
+.pnk button,.pnk summary,.pnk select{cursor:pointer}
+.pnk :is(a,button,summary,input,textarea,select):focus-visible{outline:3px solid var(--ring);outline-offset:4px}
+.pnk [hidden]{display:none!important}
+.pnk .pn-wrap{width:100%;max-width:var(--wide);margin-inline:auto;padding-inline:var(--gutter)}
+.pnk .pn-wordmark{display:inline-flex;align-items:center;gap:8px;font-size:36px;font-weight:700;line-height:1;letter-spacing:-.06em;white-space:nowrap;color:var(--denim)!important}
+.pn-wordmark svg{height:1.04em;width:1.15em}
+.pn-wordmark span{display:inline-block;transform:translateY(-.05em)}
+.pnk .pn-cta{background:var(--denim);color:white!important;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:17px;font-weight:700;line-height:1.3;letter-spacing:-.02em;min-height:60px;border-radius:60px;white-space:nowrap;padding:14px 26px;transition:background .18s,transform .18s}
+.pnk .pn-cta:hover{background:#254e78;transform:translateY(-2px)}
+.pnk .pn-cta:active{transform:translateY(0)}
+.pnk .pn-cta.pn-dark{background:var(--ink);font-size:16px;min-height:48px;padding:12px 22px}
+.pnk .pn-cta.pn-dark:hover{background:var(--denim)}
+.pnk .pn-section{padding-top:clamp(64px,6.4vw,94px);scroll-margin-top:12px}
+.pnk h2{font-size:clamp(38px,3.8vw,56px);line-height:1.1;letter-spacing:-.048em;font-weight:700;text-wrap:balance}
+.pnk h3{font-size:clamp(24px,2.1vw,32px);line-height:1.2;letter-spacing:-.045em;font-weight:700}
+.pnk .pn-alt{color:var(--denim)!important;font-size:16px;display:inline-flex;gap:8px;align-items:center;font-weight:700;line-height:1.3}
+.pnk .pn-alt:hover{text-decoration:underline!important;text-underline-offset:5px}
+.pnk .pn-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+@media(max-width:980px){
+ .pnk{--gutter:4.4vw;font-size:17px}
+ .pnk .pn-wordmark{font-size:31px}
+ .pnk .pn-cta{font-size:16px;min-height:54px;padding:12px 20px}
+ .pnk .pn-cta.pn-dark{font-size:14px;padding:12px 18px}
+}
+@media(max-width:700px){
+ .pnk{--gutter:20px;--edge:10px;font-size:16px}
+ .pnk h2{font-size:clamp(30px,8.5vw,39px)}
+ .pnk .pn-wordmark{font-size:29px;gap:5px}
+ .pnk .pn-cta.pn-dark{min-height:42px;padding:10px 16px}
+ .pnk .pn-heading{gap:14px;margin-bottom:20px}
+ .pnk .pn-section{padding-top:52px}
+ .pnk .pn-alt{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.pnk :where(button,a,img,svg,.pn-plus){transition:none!important;transform:none!important}}.pnk .pn-head{height:94px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.pn-head nav{display:flex;align-items:center;gap:clamp(20px,2.7vw,39px)}
+.pn-head nav a{font-size:16px;font-weight:700;white-space:nowrap;letter-spacing:-.025em}
+.pn-head nav a:hover{color:var(--denim)!important}
+.pnk .pn-hero-wrap{width:100%;max-width:var(--wide);padding-inline:var(--edge);margin:auto}
+.pnk .pn-hero{position:relative;display:flex;align-items:center;isolation:isolate;border-radius:36px;background:#dcebf5;overflow:hidden;min-height:clamp(480px,41.6vw,600px)}
+.pn-hero .pn-hero-img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center center;z-index:-2}
+.pn-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(226,239,249,.92) 0%,rgba(221,236,247,.73) 26%,rgba(212,231,245,.5) 40%,rgba(212,231,245,0) 57%);z-index:-1}
+.pnk .pn-hero-text{position:relative;margin-left:clamp(36px,5.05vw,76px);padding:56px 0}
+.pnk .pn-hero h1{font-size:clamp(57px,5.62vw,81px);font-weight:700;letter-spacing:-.06em;line-height:1.045;white-space:nowrap;margin:0;color:#142f4b}
+.pn-hero h1 span{display:inline-block;position:relative}
+.pn-hero h1 span svg{position:absolute;width:105%;height:.24em;left:-1%;bottom:-.17em;transform:rotate(-1.5deg)}
+.pnk .pn-hero p{font-size:clamp(18px,1.52vw,22px);line-height:1.45;letter-spacing:-.025em;margin:36px 0;color:#2d445c}
+.pn-quick{display:flex;align-items:center;gap:23px}
+.pn-quick span{font-size:20px;letter-spacing:-.035em;font-weight:700}
+.pnk .pn-services{padding-top:clamp(48px,4.7vw,72px)}
+.pn-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,1.8vw,28px)}
+.pn-card{display:flex;flex-direction:column;align-items:flex-start;border-radius:24px}
+.pn-card .pn-still{aspect-ratio:1.23;width:100%;position:relative;border-radius:26px;overflow:hidden;background:var(--wash);margin-bottom:20px;isolation:isolate}
+.pn-card img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.pn-card:nth-child(2) img{object-position:center 42%}
+.pn-card:hover img{transform:scale(1.05)}
+.pn-card .pn-still span{position:absolute;left:16px;top:16px;padding:8px 15px;border-radius:25px;background:white;font-size:16px;line-height:1.4;font-weight:700;letter-spacing:-.03em}
+.pn-card p{color:var(--muted);max-width:38ch;line-height:1.49;font-size:17px;margin:10px 0 18px}
+.pn-card .pn-alt{margin-top:auto}
+.pn-card:hover .pn-alt{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1060px){
+ .pn-head nav{gap:22px}
+ .pn-head nav a{font-size:15px}
+ .pnk .pn-hero{min-height:436px}
+ .pn-hero .pn-hero-img{object-position:41% center}
+ .pnk .pn-hero-text{margin-left:4vw}
+ .pnk .pn-hero h1{font-size:5.7vw}
+ .pnk .pn-hero p{font-size:17px;margin:29px 0}
+ .pn-quick{gap:15px}
+ .pn-quick span{font-size:17px}
+ .pn-card .pn-still{aspect-ratio:1.1;border-radius:22px}
+ .pn-card p{font-size:16px}
+}
+@media(max-width:900px){
+ .pnk .pn-head{height:80px}
+ .pn-head nav{gap:20px}
+ .pn-head nav a{font-size:14px}
+ .pn-head nav a:nth-child(2){display:none}
+ .pnk .pn-hero{min-height:389px;border-radius:26px}
+ .pnk .pn-hero-text{padding:44px 0}
+ .pn-hero .pn-hero-img{object-position:28% center}
+ .pnk .pn-hero p{font-size:16px}
+ .pn-quick .pn-cta{font-size:15px;min-height:50px;padding:12px 16px}
+ .pn-quick span{font-size:16px}
+ .pn-card h3{font-size:2.55vw}
+ .pn-card .pn-still span{font-size:14px;padding:6px 12px;left:12px;top:12px}
+}
+@media(max-width:700px){
+ .pnk .pn-head{height:72px;gap:8px}
+ .pn-head nav{display:none}
+ .pnk .pn-hero{min-height:0;border-radius:25px;align-items:flex-start;display:block;padding-bottom:clamp(225px,61vw,330px);background:#dbeaf5}
+ .pnk .pn-hero-text{margin:0;padding:34px 16px 0;text-align:center}
+ .pnk .pn-hero h1{font-size:clamp(35px,10.1vw,56px);line-height:1.07;letter-spacing:-.052em}
+ .pnk .pn-hero p{font-size:clamp(15px,3.86vw,17px);margin:24px auto 21px;letter-spacing:-.03em;line-height:1.45}
+ .pn-hero .pn-hero-img{inset:auto 0 0 0;height:clamp(255px,69vw,372px);width:100%;object-position:99% center}
+ .pn-hero:before{inset:auto 0 0;height:clamp(255px,69vw,372px);background:linear-gradient(#dbeaf5,rgba(219,234,245,0) 22%)}
+ .pn-quick{justify-content:center;gap:13px}
+ .pn-quick .pn-cta{font-size:15px;padding-inline:16px;gap:7px}
+ .pn-quick svg{width:19px}
+ .pn-quick span{font-size:16px}
+ .pnk .pn-services{padding-top:40px}
+ .pn-cards{grid-template-columns:1fr;gap:34px}
+ .pn-card .pn-still{aspect-ratio:1.25;border-radius:22px;margin-bottom:16px}
+ .pn-card h3{font-size:26px}
+ .pn-card p{margin:8px 0 12px;max-width:none}
+ .pn-card .pn-still span{font-size:15px;padding:7px 12px}
+ .pn-services .pn-heading{gap:8px}
+ .pn-services .pn-alt svg{display:none}
+ .pn-services .pn-heading .pn-alt{font-size:14px}
+}
+@media(max-width:374px){
+ .pnk .pn-head{padding-inline:14px}
+ .pnk .pn-head .pn-cta{font-size:13px;padding:9px 13px;gap:5px}
+ .pnk .pn-head .pn-cta svg,.pn-quick svg{display:none}
+ .pnk .pn-hero-text{padding-inline:9px}
+ .pnk .pn-hero p{font-size:14px}
+ .pnk .pn-hero h1{font-size:9.9vw}
+ .pnk .pn-quick{gap:10px}
+ .pn-quick span{font-size:14px}
+ .pn-services .pn-heading .pn-alt{font-size:13px}
+ .pn-services h2{font-size:27px}
+}.pn-switch{display:flex;padding:5px;border-radius:32px;background:var(--wash);gap:2px}
+.pn-switch button{font-size:16px;line-height:1.35;font-weight:700;letter-spacing:-.02em;color:var(--muted);padding:10px 20px;border-radius:30px}
+.pn-switch button[aria-pressed=true]{color:white;background:var(--denim)}
+.pn-table{width:100%;border-spacing:0;border-collapse:collapse;line-height:1.3}
+.pn-table th,.pn-table td{padding:18px 10px;text-align:center;width:20%;border-bottom:1px solid var(--line);font-size:16px}
+.pn-table th{color:#354d65;font-weight:700}
+.pn-table th:first-child{text-align:left;padding-left:0;width:40%;font-weight:400;font-size:17px}
+.pn-table thead th:first-child{font-weight:700;letter-spacing:-.04em;color:var(--ink);font-size:23px}
+.pn-table em{display:none;font-style:normal}
+.pn-table td svg{display:block;color:var(--denim);margin:auto}
+.pn-table td{color:#70869b}
+.pnk .pn-note{font-size:15px;line-height:1.5;color:var(--muted);letter-spacing:-.01em}
+.pn-table .pn-yes{margin:auto;display:grid;place-items:center;min-height:26px}
+#penka-note{margin-top:18px}
+.pn-estimator{background:#f1f6fa;border-radius:32px;padding:clamp(24px,3.8vw,60px);display:grid;grid-template-columns:1.43fr 1fr;gap:clamp(36px,5vw,85px);align-items:start}
+.pn-options,.pnk .pn-group{min-width:0}
+.pn-group+.pn-group{margin-top:30px}
+.pn-group legend,.pn-label{font-size:20px;letter-spacing:-.03em;font-weight:700}
+.pn-choice{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.pn-choice label{position:relative;cursor:pointer}
+.pn-choice label input{position:absolute;width:1px;height:1px;opacity:0}
+.pn-choice span{display:block;padding:12px clamp(12px,1.15vw,19px);border-radius:36px;font-size:16px;line-height:1.42;white-space:nowrap;letter-spacing:-.03em;font-weight:700;background:white;border:1px solid #cedeea}
+.pn-choice label:hover span{border-color:var(--denim)}
+.pn-choice input:checked+span{background:var(--denim);border-color:var(--denim);color:white}
+.pn-choice input:focus-visible+span{outline:2px solid #214568;outline-offset:3px}
+.pn-flex{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pn-number{display:flex;gap:4px;align-items:center;padding:11px 16px 11px 8px;border:1px solid var(--line);border-radius:14px;font-weight:700;background:white;font-size:18px}
+.pn-number input{border:0;width:2.6em;padding:0;text-align:right;font-size:18px;appearance:textfield;-moz-appearance:textfield}
+.pn-number input::-webkit-inner-spin-button,.pn-number input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.pnk input.pn-range{width:100%;margin:12px 0;height:22px;display:block;cursor:pointer;appearance:none;background:transparent;accent-color:var(--denim)}
+.pn-range::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(to right,var(--denim) var(--progress,16.67%),#c0d3e2 var(--progress,16.67%))}
+.pn-range::-webkit-slider-thumb{appearance:none;height:24px;width:24px;border:4px solid white;margin-top:-9px;border-radius:50%;background:var(--denim);box-shadow:0 2px 6px #183b5944}
+.pn-range::-moz-range-progress{height:6px;background:var(--denim)}
+.pn-range::-moz-range-track{height:6px;background:#c0d3e2}
+.pn-range::-moz-range-thumb{height:18px;width:18px;border:3px solid white;border-radius:50%;background:var(--denim)}
+.pn-add{padding:12px 0;min-height:55px;cursor:default;font-size:17px}
+label.pn-add{cursor:pointer;border-top:1px solid #d2e1ed}
+.pn-add small{color:var(--muted);font-size:15px;white-space:nowrap;display:inline}
+.pn-count{display:flex;align-items:center;gap:5px;font-weight:700;background:white;border-radius:35px;padding:3px}
+.pn-count button{width:36px;height:36px;background:var(--wash);color:var(--denim);border-radius:50%;font-size:23px;display:grid;place-items:center;line-height:1}
+.pn-count button:disabled{opacity:.42;cursor:default}
+.pn-count output{min-width:2ch;text-align:center;font-size:17px}
+.pn-add input{flex-shrink:0;cursor:pointer;accent-color:var(--denim);width:23px;height:23px}
+.pn-add span{margin-left:auto;color:var(--muted);font-size:16px;white-space:nowrap}
+.pn-receipt{padding:clamp(24px,2.7vw,40px);border-radius:26px;background:#304f72;color:white}
+.pn-receipt h3{color:white}
+.pn-lines{margin:26px 0;border-block:1px solid #ffffff50;padding:20px 0}
+.pn-lines .pn-flex{align-items:flex-start;font-size:16px;letter-spacing:-.01em}
+.pn-lines .pn-flex+.pn-flex{margin-top:11px}
+.pn-lines strong{white-space:nowrap}
+.pn-receipt .pn-total{font-weight:700;font-size:20px;letter-spacing:-.03em}
+.pn-total output{font-size:clamp(32px,3vw,44px);line-height:1.2;letter-spacing:-.045em;white-space:nowrap}
+.pn-receipt .pn-fine{margin:16px 0 25px;color:#e6f0f9;font-size:15px;line-height:1.45}
+.pnk button.pn-book{width:100%;background:#f9d681;color:var(--ink)!important}
+.pnk button.pn-book:hover{background:#ffe3a2}
+.pnk .pn-save{width:100%;color:white;display:flex;align-items:center;justify-content:center;gap:9px;font-size:16px;font-weight:700;min-height:44px;margin:12px 0 -6px}
+.pn-receipt button:focus-visible{outline-color:white}
+.pn-save:hover{text-decoration:underline;text-underline-offset:4px}
+.pn-questions{display:grid;grid-template-columns:.73fr 1.27fr;gap:24px}
+.pn-faq details{border-bottom:1px solid var(--line)}
+.pn-faq details:first-child{border-top:1px solid var(--line)}
+.pn-faq summary{font-weight:700;letter-spacing:-.03em;display:flex;align-items:center;justify-content:space-between;gap:18px;list-style:none;padding:22px 0;font-size:clamp(18px,1.54vw,22px)}
+.pn-faq summary::-webkit-details-marker{display:none}
+.pn-faq summary:after{content:"+";display:grid;place-items:center;flex-shrink:0;line-height:1;font-size:26px;width:39px;height:39px;font-weight:400;color:var(--denim);background:var(--wash);border-radius:50%;transition:transform .2s}
+.pn-faq details[open] summary:after{transform:rotate(45deg);background:var(--denim);color:white}
+.pn-faq details p{max-width:60ch;color:var(--muted);margin:0 48px 23px 0;font-size:17px}
+.pn-foot{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:90px;padding:34px 0 40px}
+.pn-foot p{font-size:14px;color:var(--muted)}
+.pn-foot a{flex-shrink:0}
+.pn-modal{max-width:min(480px,calc(100vw - 24px));width:100%;border:none;border-radius:26px;padding:30px;letter-spacing:-.02em;color:var(--ink);max-height:92dvh;background:white;overscroll-behavior:contain}
+.pn-modal::backdrop{background:#152b4180;backdrop-filter:blur(4px)}
+#penka-close{height:40px;width:40px;display:grid;place-items:center;background:var(--wash);border-radius:50%}
+.pn-modal .pn-note{margin:12px 0}
+.pn-dates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.pn-dates label{position:relative;min-width:0;font-size:15px;font-weight:700}
+.pn-dates svg{position:absolute;right:13px;bottom:15px;pointer-events:none}
+.pn-modal :is(input,textarea,select){display:block;font:400 16px/1.35 Manrope,Arial,sans-serif;border:1px solid #c3d2e0;border-radius:12px;width:100%;min-width:0;resize:vertical;appearance:none;background:white;padding:12px;margin-top:6px;height:48px;letter-spacing:-.02em}
+.pn-modal select{padding-right:33px}
+.pn-modal textarea{height:172px;line-height:1.5;resize:vertical;background:#f5f9fc}
+.pn-modal .pn-cta{margin-top:16px;width:100%;min-height:50px}
+.pn-modal [id="penka-status"]{text-align:center;margin:10px 0 0}
+#penka-status:empty{margin:0}
+@media(max-width:1100px){
+ .pn-estimator{grid-template-columns:1.22fr 1fr;gap:30px;padding:30px}
+ .pn-table th,.pn-table td{font-size:15px}
+ .pn-table th:first-child{width:36%}
+ .pn-table thead th:first-child{font-size:20px}
+ .pn-table th:first-child{font-size:16px}
+ .pn-switch button{padding:10px 14px}
+ .pn-add small{display:block}
+}
+@media(max-width:870px){
+ .pn-estimator{grid-template-columns:1fr;gap:22px}
+ .pn-add small{display:inline}
+ .pn-questions{grid-template-columns:1fr}
+ .pn-questions br{display:none}
+ .pn-table thead th span{display:none}
+ .pn-table thead th em{display:inline}
+ .pn-foot{margin-top:58px}
+ .pn-foot p{max-width:38ch;text-align:center}
+}
+@media(max-width:700px){
+ .pn-switch{width:100%;padding:4px}
+ .pn-switch button{flex:auto;text-align:center;padding:10px 6px;font-size:15px}
+ .pn-table{table-layout:fixed}
+ .pn-table th,.pn-table td{padding:12px 3px;width:21%}
+ .pn-table th:first-child{width:37%;font-size:14px;line-height:1.35}
+ .pn-table thead th:first-child{font-size:15px}
+ .pn-table thead th:not(:first-child){font-size:13px;letter-spacing:-.03em;hyphens:auto;overflow-wrap:anywhere}
+ .pn-table td svg{width:21px;height:21px}
+ .pnk .pn-note{font-size:14px}
+ .pn-estimator{margin-inline:-10px;padding:23px 16px 14px;border-radius:24px;gap:16px}
+ .pn-choice{gap:7px;margin-top:12px}
+ .pn-choice span{font-size:15px;padding:10px 13px}
+ .pn-group legend,.pn-label{font-size:18px}
+ .pn-group+.pn-group{margin-top:24px}
+ .pn-number{padding:8px 10px 8px 3px}
+ .pn-add{font-size:16px;gap:9px}
+ .pn-add span{font-size:15px}
+ .pn-add small{display:block;font-size:14px}
+ .pn-receipt{padding:22px 18px;margin-inline:-3px;border-radius:19px}
+ .pn-lines{margin:19px 0;padding:16px 0}
+ .pn-lines .pn-flex{font-size:15px}
+ .pn-receipt .pn-fine{font-size:14px;margin:13px 0 20px}
+ .pn-faq summary{font-size:17px;padding:16px 0;gap:10px}
+ .pn-faq summary:after{height:33px;width:33px;font-size:23px}
+ .pn-faq details p{font-size:16px;margin-right:15px}
+ .pn-foot{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:50px;padding:24px 0 30px}
+ .pn-foot p{order:3;max-width:none;text-align:left;width:100%}
+ .pn-modal{padding:19px;border-radius:22px}
+ .pn-modal .pn-cta{font-size:15px}
+ .pn-modal :is(input,select){padding-inline:7px}
+ .pn-modal select{padding-right:20px}
+ .pn-dates{gap:6px}
+ .pn-dates svg{right:6px}
+}
+@media(max-width:405px){
+ .pn-dates{grid-template-columns:1fr}
+ .pn-table thead th:not(:first-child){font-size:12px}
+ .pn-card .pn-still{aspect-ratio:1.3}
+ .pn-add span{font-size:14px}
+ .pn-choice span{padding:10px 11px;font-size:14px}
+}</style></head><body><div id="penka-top" class="pnk">
+ <header class="pn-wrap pn-head">
+  <a class="pn-wordmark" href="#penka-top" aria-label="Пенка, в начало"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g fill="#37648d" stroke="none"><circle cx="13" cy="27" r="11"/><circle cx="21" cy="17" r="11.5"/><circle cx="29" cy="28" r="10"/><path d="M12 24h18v14H12z"/><circle cx="38" cy="8" r="4.3" fill="#f3c964"/></g><path fill="#fff" stroke="none" d="M21 13Q22 23 32 24Q22 25 21 35Q20 25 10 24Q20 23 21 13"/></svg><span>пенка</span></a>
+  <nav aria-label="Основное меню">
+   <a href="#penka-services">Услуги</a>
+   <a href="#penka-list">Что входит</a>
+   <a href="#penka-calc">Калькулятор</a>
+   <a href="#penka-faq">Вопросы</a>
+  </nav>
+  <a href="#penka-plan" class="pn-cta pn-dark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 5 2.5 2.5L16 13"/></svg>Заказать уборку</a>
+ </header>
+ <section class="pn-hero-wrap" aria-label="Клининг в Москве">
+  <div class="pn-hero">
+   <img class="pn-hero-img" alt="Рука в синей перчатке моет стекло жёлтой губкой" src="hero.webp" fetchpriority="high">
+   <div class="pn-hero-text">
+    <h1>Уборка квартир<br>в <span>Москве<svg viewBox="0 0 355 24" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18C84 2 234 -5 348 10C356 11 355 16 344 16C219 10 101 14 11 24C1 25 -4 20 5 18Z" fill="#f3c964"/></svg></span></h1>
+    <p>Привезём инвентарь и&nbsp;средства с&nbsp;собой.<br>Узнайте цену до&nbsp;заказа, без&nbsp;звонка.</p>
+    <div class="pn-quick"><a class="pn-cta" href="#penka-calc"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 11h.2M12 11h.2M16 11h.2M8 14.5h.2M12 14.5h.2M16 14.5h.2M8 18h.2M12 18h4"/></svg>Рассчитать стоимость</a><span>от&nbsp;2&nbsp;900&nbsp;₽</span></div>
+   </div>
+  </div>
+ </section>
+ <section class="pn-wrap pn-section pn-services" id="penka-services">
+  <div class="pn-heading"><h2>Виды уборки</h2><a class="pn-alt" href="#penka-list"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/><circle cx="9" cy="5" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="7" cy="19" r="2" fill="white"/></svg>Сравнить услуги</a></div>
+  <div class="pn-cards">
+   <a class="pn-card" href="#penka-basic">
+    <div class="pn-still"><img src="item0.webp" alt="Жёлтая губка и синяя салфетка из микрофибры"><span>от 2 900 ₽</span></div>
+    <h3>Поддерживающая</h3>
+    <p>На каждый день. Уберём пыль, вымоем полы, кухню и&nbsp;сантехнику.</p>
+    <span class="pn-alt">Выбрать уборку</span>
+   </a>
+   <a class="pn-card" href="#penka-deep">
+    <div class="pn-still"><img src="item1.webp" alt="Распылитель с чистящим средством"><span>от 4 900 ₽</span></div>
+    <h3>Генеральная</h3>
+    <p>Отмоем фасады и&nbsp;плитку, протрём двери и&nbsp;доберёмся до&nbsp;плинтусов.</p>
+    <span class="pn-alt">Выбрать уборку</span>
+   </a>
+   <a class="pn-card" href="#penka-post">
+    <div class="pn-still"><img src="item2.webp" alt="Синее ведро с жёлтыми перчатками"><span>от 6 500 ₽</span></div>
+    <h3>После ремонта</h3>
+    <p>Удалим строительную пыль, следы скотча и&nbsp;затирки. Подготовим квартиру к&nbsp;переезду.</p>
+    <span class="pn-alt">Выбрать уборку</span>
+   </a>
+  </div>
+ </section>
+</div><div id="penka-tools" class="pnk">
+ <section id="penka-list" class="pn-wrap pn-section">
+  <div class="pn-heading"><h2>Что входит в уборку</h2>
+   <div class="pn-switch" role="group" aria-label="Выберите помещение"><button type="button" data-room="0" aria-pressed="true">Комнаты</button><button type="button" data-room="1" aria-pressed="false">Кухня</button><button type="button" data-room="2" aria-pressed="false">Ванная</button></div>
+  </div>
+  <div aria-live="polite">
+   <table class="pn-table" aria-label="Сравнение уборок">
+    <thead><tr><th scope="col" id="penka-zone">Комнаты и коридор</th><th scope="col"><span>Поддерживающая</span><em>Обычная</em></th><th scope="col"><span>Генеральная</span><em>Гене&shy;раль&shy;ная</em></th><th scope="col">После ремонта</th></tr></thead>
+    <tbody id="penka-jobs"></tbody>
+   </table>
+  </div>
+  <p class="pn-note" id="penka-note">Окна, балкон и бытовую технику внутри можно добавить отдельно.</p>
+ </section>
+ <section class="pn-wrap pn-section" id="penka-calc">
+  <div class="pn-heading"><h2>Сколько стоит уборка?</h2></div>
+  <div class="pn-estimator">
+   <div class="pn-options">
+    <fieldset class="pn-group">
+     <legend>Вид уборки</legend>
+     <div class="pn-choice" id="penka-choices">
+      <label><input type="radio" name="penka-kind" value="basic" checked><span>Поддерживающая</span></label>
+      <label><input type="radio" name="penka-kind" value="deep"><span>Генеральная</span></label>
+      <label><input type="radio" name="penka-kind" value="post"><span>После ремонта</span></label>
+     </div>
+    </fieldset>
+    <div class="pn-group">
+     <div class="pn-flex"><label class="pn-label" for="penka-area">Площадь квартиры</label><label class="pn-number"><input type="number" step="1" min="20" max="200" value="50" inputmode="numeric" id="penka-meters" aria-label="Площадь в квадратных метрах"> м²</label></div>
+     <input class="pn-range" id="penka-area" type="range" min="20" max="200" step="1" value="50">
+     <div class="pn-flex pn-note"><span>20 м²</span><span>200 м²</span></div>
+    </div>
+    <fieldset class="pn-group">
+     <legend>Дополнительно</legend>
+     <div class="pn-flex pn-add"><div>Вымыть окна <small id="penka-winprice"></small></div>
+      <div class="pn-count"><button type="button" aria-label="Убрать одно окно" id="penka-minus">−</button><output id="penka-windows" aria-label="Количество окон">0</output><button type="button" aria-label="Добавить одно окно" id="penka-plus">+</button></div>
+     </div>
+     <div id="penka-addons"></div>
+    </fieldset>
+   </div>
+   <aside class="pn-receipt" aria-label="Смета уборки">
+    <div class="pn-flex"><h3>Ваш расчёт</h3><svg width="35" height="35" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="#f9d681" stroke="none" d="M13 5Q14 17 26 18Q14 19 13 31Q12 19 0 18Q12 17 13 5M26 0Q27 6 33 7Q27 8 26 14Q25 8 19 7Q25 6 26 0"/></svg></div>
+    <div class="pn-lines" id="penka-lines"></div>
+    <div class="pn-flex pn-total"><span>Итого</span><output id="penka-total" aria-live="polite"></output></div>
+    <p class="pn-fine">Выезд по Москве в пределах МКАД, средства и&nbsp;инвентарь уже включены.</p>
+    <button class="pn-cta pn-book" type="button" id="penka-book"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 5 2.5 2.5L16 13"/></svg>Выбрать дату</button>
+    <button class="pn-save" type="button" id="penka-save"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/></svg>Скачать расчёт</button>
+   </aside>
+  </div>
+ </section>
+ <section class="pn-wrap pn-section pn-questions" id="penka-faq">
+  <h2>Частые<br> вопросы</h2>
+  <div class="pn-faq">
+   <details><summary>Как подготовить квартиру?</summary><p>Уберите документы, украшения и хрупкие вещи. Важно, чтобы в квартире были вода и электричество. Инвентарь и средства привезём с собой.</p></details>
+   <details><summary>Нужно ли оставаться дома?</summary><p>Можно встретить нас в начале и вернуться к окончанию уборки. Заранее обсудим, как попасть в квартиру и где оставить ключи.</p></details>
+   <details><summary>Что считается одним окном?</summary><p>Один стандартный оконный проём с одной или двумя створками. Моем стекло с доступных сторон, раму и подоконник. Панорамное остекление обсудим отдельно.</p></details>
+   <details><summary>Когда может измениться цена?</summary><p>Расчёт действует для указанной площади и набора услуг внутри МКАД. Если на месте потребуется больше работ, согласуем стоимость до начала уборки. Вывоз строительного мусора в услугу не входит.</p></details>
+   <details><summary>Что делать, если дома питомцы?</summary><p>Предупредите об этом, когда будете согласовывать заказ. Заранее подготовьте для питомца спокойное место вдали от пылесоса и открытых окон.</p></details>
+  </div>
+ </section>
+ <footer class="pn-wrap"><div class="pn-foot">
+  <a class="pn-wordmark" href="#penka-top" aria-label="Пенка, в начало"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g fill="#37648d" stroke="none"><circle cx="13" cy="27" r="11"/><circle cx="21" cy="17" r="11.5"/><circle cx="29" cy="28" r="10"/><path d="M12 24h18v14H12z"/><circle cx="38" cy="8" r="4.3" fill="#f3c964"/></g><path fill="#fff" stroke="none" d="M21 13Q22 23 32 24Q22 25 21 35Q20 25 10 24Q20 23 21 13"/></svg><span>пенка</span></a>
+  <p id="penka-demo">Демонстрационный шаблон. Цены для примера, заявки не отправляются.</p>
+  <a class="pn-alt" id="penka-contact" href="#penka-calc">Рассчитать цену</a>
+ </div></footer>
+ <dialog id="penka-modal" class="pn-modal" aria-labelledby="penka-modal-title">
+  <div class="pn-flex"><h3 id="penka-modal-title">Заявка на уборку</h3><button type="button" id="penka-close" aria-label="Закрыть"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+  <p class="pn-note" id="penka-explain">Выберите удобное время. В демо можно сохранить текст заявки. Бронирования и отправки нет.</p>
+  <div class="pn-dates">
+   <label>Желаемая дата<input type="date" id="penka-date" required></label>
+   <label>Время начала<select id="penka-time"><option>09:00–12:00</option><option>12:00–15:00</option><option>15:00–18:00</option><option>18:00–20:00</option></select><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+  </div>
+  <textarea readonly rows="6" aria-label="Текст заявки" id="penka-order"></textarea>
+  <a class="pn-cta" hidden id="penka-send">Открыть почту</a>
+  <button type="button" id="penka-copy" class="pn-cta"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4 16q-1 0-1-2V6q0-3 3-3h8q2 0 2 1"/></svg>Скопировать заявку</button>
+  <p class="pn-note" id="penka-status" role="status"></p>
+ </dialog>
+</div>
+<script>
+(function(){
+'use strict';
+const cfg={
+  email:'',
+  types:{basic:['Поддерживающая',2900,60],deep:['Генеральная',4900,100],post:['После ремонта',6500,125]},
+  included:40,window:500,
+  extra:[['Духовка внутри',600],['Холодильник внутри',700],['Уборка балкона',900]]
+};
+const id=x=>document.getElementById('penka-'+x), root=id('tools');
+if(!root||root.dataset.ready)return;
+root.dataset.ready='true';
+const money=n=>n.toLocaleString('ru-RU')+' ₽';
+const rooms=[
+ ['Комнаты и коридор',['Удалить пыль с открытых поверхностей','Пропылесосить и вымыть полы','Протереть двери и плинтусы','Удалить строительную пыль']],
+ ['Кухня',['Вымыть раковину и столешницу','Протереть плиту и стол','Отмыть фасады и фартук от жира','Снять следы защитной плёнки']],
+ ['Ванная и туалет',['Вымыть сантехнику и зеркала','Вымыть полы','Отмыть плитку по всей высоте','Удалить следы затирки']]
+];
+function showRoom(index){
+ root.querySelectorAll('[data-room]').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.room===index)));
+ id('zone').textContent=rooms[index][0];
+ id('jobs').innerHTML=rooms[index][1].map((s,i)=>'<tr><th scope="row">'+s+'</th>'+[1,2,3].map(j=>i<=j?'<td><span class="pn-yes" role="img" aria-label="Входит"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" stroke-width="2.6"/></svg></span></td>':'<td><span role="img" aria-label="Не входит">—</span></td>').join('')+'</tr>').join('');
+}
+root.querySelectorAll('[data-room]').forEach(b=>b.onclick=()=>showRoom(+b.dataset.room));showRoom(0);
+let windows=0,total=0,lines=[];
+const meters=id('meters'), slider=id('area'),modal=id('modal'),date=id('date'),time=id('time'),txt=id('order');
+const inputs=[...root.querySelectorAll('[name=penka-kind]')];
+const extras=cfg.extra.map(([name,price])=>{
+ const row=document.createElement('label');row.className='pn-flex pn-add';row.textContent=name;
+ const label=document.createElement('span');label.textContent='+'+money(price);row.append(label);
+ const cb=document.createElement('input');cb.type='checkbox';cb.onchange=draw;row.append(cb);id('addons').append(row);return cb;
+});
+id('winprice').textContent='('+money(cfg.window)+' за окно)';
+function calc(k,a,w,selected){
+ const [title,base,rate]=cfg.types[k];
+ const rows=[[title+' · '+a+' м²',base]];
+ if(a>cfg.included)rows.push(['Сверх '+cfg.included+' м² · '+(a-cfg.included)+' × '+rate+' ₽',(a-cfg.included)*rate]);
+ if(w)rows.push(['Окна · '+w+' шт.',w*cfg.window]);
+ cfg.extra.forEach((v,i)=>{if(selected[i])rows.push(v)});
+ return rows;
+}
+function draw(){
+ const area=+slider.value;
+ slider.style.setProperty('--progress',((area-20)/180*100)+'%');
+ slider.setAttribute('aria-valuetext',area+' м²');
+ id('windows').value=windows;id('minus').disabled=windows===0;id('plus').disabled=windows===10;
+ lines=calc(inputs.find(b=>b.checked).value,area,windows,extras.map(cb=>cb.checked));
+ total=lines.reduce((acc,p)=>acc+p[1],0);
+ id('lines').replaceChildren(...lines.map(([s,p])=>{
+  const row=document.createElement('div');row.className='pn-flex';
+  const label=document.createElement('span');label.textContent=s;
+  const price=document.createElement('strong');price.textContent=money(p);row.append(label,price);return row;
+ }));
+ id('total').textContent=money(total);
+}
+slider.oninput=()=>{meters.value=slider.value;draw()};
+meters.oninput=()=>{if(meters.validity.valid&&meters.value){slider.value=meters.value;draw()}};
+meters.onblur=()=>{slider.value=meters.value?Math.round(+meters.value):slider.value;meters.value=slider.value;draw()};
+meters.onkeydown=e=>{if(e.key==='Enter')meters.blur()};
+id('minus').onclick=()=>{windows=Math.max(0,windows-1);draw()};
+id('plus').onclick=()=>{windows=Math.min(10,windows+1);draw()};
+inputs.forEach(b=>b.onchange=draw);
+function estimate(){return lines.map(([s,p])=>s+' — '+money(p)).concat(['Итого — '+money(total)]).join('\n')}
+id('save').onclick=()=>{
+ const link=document.createElement('a');const file=new Blob(['\ufeffПенка · Расчёт уборки\n\n'+estimate()+'\n\nМосква в пределах МКАД. Выезд и инвентарь включены.'],{type:'text/plain;charset=utf-8'});
+ link.href=URL.createObjectURL(file);link.download='penka-raschet.txt';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),8000);
+};
+const live=/^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(cfg.email);
+if(live){
+ id('demo').textContent='Уборка квартир в Москве';
+ id('contact').href='mailto:'+cfg.email;id('contact').textContent=cfg.email;
+ id('explain').textContent='Выберите удобное время и отправьте заявку через почту. Подтвердим время в ответном письме.';
+}
+function draft(){
+ const valid=date.validity.valid;
+ id('status').textContent=valid?'':'Выберите дату не раньше завтрашнего дня.';
+ id('copy').disabled=!valid;id('send').hidden=!live||!valid;
+ txt.value=valid?'Здравствуйте! Хочу заказать уборку.\n'+date.value.split('-').reverse().join('.')+', '+time.value+' (МСК)\n'+estimate()+'\nПодтвердите, пожалуйста, время и стоимость.':'';
+ if(live)id('send').href='mailto:'+cfg.email+'?subject='+encodeURIComponent('Заявка на уборку')+'&body='+encodeURIComponent(txt.value);
+}
+id('book').onclick=()=>{
+ const day=new Date(new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Moscow'}).format(new Date())+'T12:00:00Z');
+ day.setUTCDate(day.getUTCDate()+1);date.min=day.toISOString().slice(0,10);
+ if(!date.value||date.value<date.min)date.value=date.min;
+ draft();modal.showModal();
+};
+date.oninput=time.onchange=draft;
+id('close').onclick=()=>modal.close();
+modal.addEventListener('click',e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}});
+id('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(txt.value);id('status').textContent='Текст заявки скопирован.'}
+ catch{txt.focus();txt.select();let copied=false;try{copied=document.execCommand('copy')}catch{}id('status').textContent=copied?'Текст заявки скопирован.':'Текст выделен. Выберите «Копировать».'}
+};
+const jump=(hash)=>{
+ const key=hash.replace('#penka-','');
+ if(['basic','deep','post','plan','calc'].includes(key)){
+  const pick=inputs.find(b=>b.value===key);if(pick){pick.checked=true;draw()}
+  return id('calc');
+ }
+ return ['services','list','top','faq'].includes(key)?id(key):null;
+};
+document.addEventListener('click',e=>{
+ if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey||e.button!==0)return;
+ const a=e.target.closest('a[href^="#penka-"]');if(!a)return;
+ const target=jump(a.hash);if(!target)return;
+ e.preventDefault();e.stopPropagation();
+ target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+ target.setAttribute('tabindex','-1');target.focus({preventScroll:true});
+},true);
+draw();
+if(location.hash.startsWith('#penka-'))requestAnimationFrame(()=>jump(location.hash)?.scrollIntoView());
+})();
+</script></body></html>
